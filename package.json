@@ -1,0 +1,14 @@
+{
+  "name": "com.kmiecis.mathematics.commons",
+  "displayName": "Unity Mathematics Commons",
+  "author": {
+    "name": "Kmiecis",
+    "email": "slawekkmiecik@gmail.com"
+  },
+  "description": "Scripts library of methods that Unity Mathematics should have by default",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kmiecis/Unity-Package-Mathematics-Commons.git"
+  }
+}
