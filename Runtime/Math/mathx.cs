@@ -4,13 +4,20 @@ using Unity.Mathematics;
 namespace Common.Mathematics
 {
     /// <summary> Extended math library </summary>
-    public static class mathx
+    public static partial class mathx
     {
         public const float EPS = 1e-6f;
 
         public const float ROOT_2 = 1.41421356237f;
         public const float ROOT_3 = 1.73205080757f;
         public const float ROOT_5 = 2.23606797750f;
+
+        public static readonly float3 up = new float3(0, 1, 0);
+        public static readonly float3 down = new float3(0, -1, 0);
+        public static readonly float3 right = new float3(1, 0, 0);
+        public static readonly float3 left = new float3(-1, 0, 0);
+        public static readonly float3 forward = new float3(0, 0, 1);
+        public static readonly float3 back = new float3(0, 0, -1);
 
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -254,187 +261,6 @@ namespace Common.Mathematics
         public static float4 lerp(float4 v0, float4 v1, float4 v2, float3 w)
         {
             return v0 * w.x + v1 * w.y + v2 * w.z;
-        }
-
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(float a, int2 b)
-        {
-            return new float2(
-                a * b.x,
-                a * b.y
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(float a, int3 b)
-        {
-            return new float3(
-                a * b.x,
-                a * b.y,
-                a * b.z
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(float a, int4 b)
-        {
-            return new float4(
-                a * b.x,
-                a * b.y,
-                a * b.z,
-                a * b.w
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(int2 a, float b)
-        {
-            return new float2(
-                a.x * b,
-                a.y * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(int3 a, float b)
-        {
-            return new float3(
-                a.x * b,
-                a.y * b,
-                a.z * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(int4 a, float b)
-        {
-            return new float4(
-                a.x * b,
-                a.y * b,
-                a.z * b,
-                a.w * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(float a, uint2 b)
-        {
-            return new float2(
-                a * b.x,
-                a * b.y
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(float a, uint3 b)
-        {
-            return new float3(
-                a * b.x,
-                a * b.y,
-                a * b.z
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(float a, uint4 b)
-        {
-            return new float4(
-                a * b.x,
-                a * b.y,
-                a * b.z,
-                a * b.w
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(uint2 a, float b)
-        {
-            return new float2(
-                a.x * b,
-                a.y * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(uint3 a, float b)
-        {
-            return new float3(
-                a.x * b,
-                a.y * b,
-                a.z * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(uint4 a, float b)
-        {
-            return new float4(
-                a.x * b,
-                a.y * b,
-                a.z * b,
-                a.w * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(float a, byte2 b)
-        {
-            return new float2(
-                a * b.x,
-                a * b.y
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(float a, byte3 b)
-        {
-            return new float3(
-                a * b.x,
-                a * b.y,
-                a * b.z
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(float a, byte4 b)
-        {
-            return new float4(
-                a * b.x,
-                a * b.y,
-                a * b.z,
-                a * b.w
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float2 mul(byte2 a, float b)
-        {
-            return new float2(
-                a.x * b,
-                a.y * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float3 mul(byte3 a, float b)
-        {
-            return new float3(
-                a.x * b,
-                a.y * b,
-                a.z * b
-            );
-        }
-
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static float4 mul(byte4 a, float b)
-        {
-            return new float4(
-                a.x * b,
-                a.y * b,
-                a.z * b,
-                a.w * b
-            );
         }
 
 

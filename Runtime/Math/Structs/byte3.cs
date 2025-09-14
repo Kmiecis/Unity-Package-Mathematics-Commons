@@ -1,19 +1,33 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
 using Unity.Mathematics;
 
 namespace Common.Mathematics
 {
     [Serializable]
+    [StructLayout(LayoutKind.Explicit)]
     public struct byte3
     {
+        [FieldOffset(0)]
         public byte x;
+        [FieldOffset(1)]
         public byte y;
+        [FieldOffset(2)]
         public byte z;
 
         /// <summary>byte3 zero value.</summary>
         public static readonly byte3 zero;
+        /// <summary>byte3 one value.</summary>
+        public static readonly byte3 one = new byte3(1, 1, 1);
+
+        /// <summary>byte3 up value.</summary>
+        public static readonly byte3 up = new byte3(0, 1, 0);
+        /// <summary>byte3 right value.</summary>
+        public static readonly byte3 right = new byte3(1, 0, 0);
+        /// <summary>byte3 forward value.</summary>
+        public static readonly byte3 forward = new byte3(0, 0, 1);
 
         /// <summary>Constructs a byte3 vector from two byte values.</summary>
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
